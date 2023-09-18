@@ -1,1 +1,1 @@
-### Adding the goals to be achieved for every sprint based on the current work updates.
+- Adding the goals to be achieved for every sprint based on the current work updates.
