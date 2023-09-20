@@ -1,4 +1,3 @@
-- Adding the goals to be achieved for every sprint based on the current work updates.
 ## Research and Development Questions
 
 ### Research Questions
@@ -9,7 +8,9 @@
 
 ### Development Questions
 - Deploy the final study and implementation on the real YouBot hardware and test the performance and efficiency compared with YOLOv8 model.
-## 15th OCTOBER
+
+## SPRINT GOALS
+### 15th OCTOBER
 - Complete RnD proposal submission and register for RnD - Draft for Deebul by 30th September.
 - Collect all the dataset related to RoboCup@Work and 6d dataset of HOPE (Simulated).
 - Create/Train a model (E.g. ResNet50, ResNet18) on the RoboCup@Work and 6d HOP datasets.
