@@ -10,8 +10,8 @@
 ### Development Questions
 - Deploy the final study and implementation on the real YouBot hardware and test the performance and efficiency compared with YOLOv8 model.
 ## 15th OCTOBER
-- Collect all the dataset related to RoboCup@Work and 6d dataset of HOPE.
+- Complete RnD proposal submission and register for RnD - Draft for Deebul by 30th September.
+- Collect all the dataset related to RoboCup@Work and 6d dataset of HOPE (Simulated).
 - Create/Train a model (E.g. ResNet50, ResNet18) on the RoboCup@Work and 6d HOP datasets.
-- Study on Error correcting encoding methods.
-- What fusion methods to be used to get a single output for the used datasets.
-- Complete RnD proposal submission and register for RnD.
+- Article/Blog on Error correcting encoding and other encoding methods (Jupyter).
+- What fusion methods to be used to get a single output for the used datasets - Article/Blog on the findings.
